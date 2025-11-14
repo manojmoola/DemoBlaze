@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Demoblaze Automation Suite" parallel="false">
+
+    <!-- Listeners MUST come before <test> -->
+    <listeners>
+        <listener class-name="reports.ExtentListener" />
+    </listeners>
+
+    <test name="All Test Cases">
+        <classes>
+            <class name="TestCases.LoginTests"/>
+            <class name="TestCases.SignupTests"/>
+            <class name="TestCases.ProductTests"/>
+            <class name="TestCases.CartTests"/>
+            <class name="TestCases.OrderTests"/>
+            <class name="TestCases.LogoutTests"/>
+            <class name="TestCases.ProductDetailsTests"/>
+            <class name="TestCases.ResponsiveTests"/>
+        </classes>
+    </test>
+
+</suite>

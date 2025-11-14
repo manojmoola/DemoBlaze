@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-14T16:32:01 IST" name="Demoblaze Automation Suite" finished-at="2025-11-14T16:33:34 IST" duration-ms="93338">
+    <groups>
+    </groups>
+    <test started-at="2025-11-14T16:32:01 IST" name="All Test Cases" finished-at="2025-11-14T16:33:34 IST" duration-ms="93338">
+      <class name="TestCases.OrderTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestCases.OrderTests@f09733f]" started-at="2025-11-14T16:33:03 IST" name="setUp" finished-at="2025-11-14T16:33:07 IST" duration-ms="4037" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="placeOrderSuccessfully()[pri:0, instance:TestCases.OrderTests@f09733f]" started-at="2025-11-14T16:33:07 IST" name="placeOrderSuccessfully" finished-at="2025-11-14T16:33:14 IST" duration-ms="7040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- placeOrderSuccessfully -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.OrderTests@f09733f]" started-at="2025-11-14T16:33:14 IST" name="tearDown" finished-at="2025-11-14T16:33:15 IST" duration-ms="584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.OrderTests -->
+      <class name="TestCases.CartTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestCases.CartTests@4b45a2f5]" started-at="2025-11-14T16:32:52 IST" name="setUp" finished-at="2025-11-14T16:32:57 IST" duration-ms="4879" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addItemToCart()[pri:0, instance:TestCases.CartTests@4b45a2f5]" started-at="2025-11-14T16:32:57 IST" name="addItemToCart" finished-at="2025-11-14T16:33:03 IST" duration-ms="5717" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addItemToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.CartTests@4b45a2f5]" started-at="2025-11-14T16:33:03 IST" name="tearDown" finished-at="2025-11-14T16:33:03 IST" duration-ms="299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.CartTests -->
+      <class name="TestCases.ResponsiveTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestCases.ResponsiveTests@2794eab6]" started-at="2025-11-14T16:33:27 IST" name="setUp" finished-at="2025-11-14T16:33:30 IST" duration-ms="3305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMobileView()[pri:0, instance:TestCases.ResponsiveTests@2794eab6]" started-at="2025-11-14T16:33:30 IST" name="testMobileView" finished-at="2025-11-14T16:33:31 IST" duration-ms="410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMobileView -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.ResponsiveTests@2794eab6]" started-at="2025-11-14T16:33:31 IST" name="tearDown" finished-at="2025-11-14T16:33:31 IST" duration-ms="195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestCases.ResponsiveTests@2794eab6]" started-at="2025-11-14T16:33:31 IST" name="setUp" finished-at="2025-11-14T16:33:34 IST" duration-ms="2704" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testTabletView()[pri:0, instance:TestCases.ResponsiveTests@2794eab6]" started-at="2025-11-14T16:33:34 IST" name="testTabletView" finished-at="2025-11-14T16:33:34 IST" duration-ms="422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTabletView -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.ResponsiveTests@2794eab6]" started-at="2025-11-14T16:33:34 IST" name="tearDown" finished-at="2025-11-14T16:33:34 IST" duration-ms="239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.ResponsiveTests -->
+      <class name="TestCases.SignupTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestCases.SignupTests@791f145a]" started-at="2025-11-14T16:32:29 IST" name="setUp" finished-at="2025-11-14T16:32:45 IST" duration-ms="15776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="userSignup()[pri:0, instance:TestCases.SignupTests@791f145a]" started-at="2025-11-14T16:32:45 IST" name="userSignup" finished-at="2025-11-14T16:32:46 IST" duration-ms="997" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userSignup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.SignupTests@791f145a]" started-at="2025-11-14T16:32:46 IST" name="tearDown" finished-at="2025-11-14T16:32:46 IST" duration-ms="257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.SignupTests -->
+      <class name="TestCases.LoginTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestCases.LoginTests@55634720]" started-at="2025-11-14T16:32:01 IST" name="setUp" finished-at="2025-11-14T16:32:28 IST" duration-ms="26901" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLogin()[pri:0, instance:TestCases.LoginTests@55634720]" started-at="2025-11-14T16:32:28 IST" name="validLogin" finished-at="2025-11-14T16:32:29 IST" duration-ms="927" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.LoginTests@55634720]" started-at="2025-11-14T16:32:29 IST" name="tearDown" finished-at="2025-11-14T16:32:29 IST" duration-ms="277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.LoginTests -->
+      <class name="TestCases.ProductTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestCases.ProductTests@38cee291]" started-at="2025-11-14T16:32:46 IST" name="setUp" finished-at="2025-11-14T16:32:51 IST" duration-ms="4933" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="navigateThroughProducts()[pri:0, instance:TestCases.ProductTests@38cee291]" started-at="2025-11-14T16:32:51 IST" name="navigateThroughProducts" finished-at="2025-11-14T16:32:52 IST" duration-ms="489" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateThroughProducts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.ProductTests@38cee291]" started-at="2025-11-14T16:32:52 IST" name="tearDown" finished-at="2025-11-14T16:32:52 IST" duration-ms="251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.ProductTests -->
+      <class name="TestCases.ProductDetailsTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestCases.ProductDetailsTests@41a0aa7d]" started-at="2025-11-14T16:33:22 IST" name="setUp" finished-at="2025-11-14T16:33:25 IST" duration-ms="3006" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="viewProductDetails()[pri:0, instance:TestCases.ProductDetailsTests@41a0aa7d]" started-at="2025-11-14T16:33:25 IST" name="viewProductDetails" finished-at="2025-11-14T16:33:27 IST" duration-ms="2075" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.ProductDetailsTests@41a0aa7d]" started-at="2025-11-14T16:33:27 IST" name="tearDown" finished-at="2025-11-14T16:33:27 IST" duration-ms="296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.ProductDetailsTests -->
+      <class name="TestCases.LogoutTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestCases.LogoutTests@e350b40]" started-at="2025-11-14T16:33:15 IST" name="setUp" finished-at="2025-11-14T16:33:20 IST" duration-ms="5147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="logoutAfterLogin()[pri:0, instance:TestCases.LogoutTests@e350b40]" started-at="2025-11-14T16:33:20 IST" name="logoutAfterLogin" finished-at="2025-11-14T16:33:22 IST" duration-ms="1714" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutAfterLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.LogoutTests@e350b40]" started-at="2025-11-14T16:33:22 IST" name="tearDown" finished-at="2025-11-14T16:33:22 IST" duration-ms="289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.LogoutTests -->
+    </test> <!-- All Test Cases -->
+  </suite> <!-- Demoblaze Automation Suite -->
+</testng-results>
